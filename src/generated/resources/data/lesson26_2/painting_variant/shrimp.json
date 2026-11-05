@@ -1,0 +1,13 @@
+{
+  "asset_id": "lesson26_2:shrimp",
+  "author": {
+    "color": "gray",
+    "translate": "painting.lesson26_2.shrimp.author"
+  },
+  "height": 1,
+  "title": {
+    "color": "yellow",
+    "translate": "painting.lesson26_2.shrimp.title"
+  },
+  "width": 2
+}

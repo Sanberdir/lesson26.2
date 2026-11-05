@@ -1,0 +1,13 @@
+{
+  "asset_id": "lesson26_2:world",
+  "author": {
+    "color": "gray",
+    "translate": "painting.lesson26_2.world.author"
+  },
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "translate": "painting.lesson26_2.world.title"
+  },
+  "width": 2
+}
