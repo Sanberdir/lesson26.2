@@ -21,6 +21,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import ru.imaginaerum.lesson26_2.data.ModDataComponents;
 import ru.imaginaerum.lesson26_2.init.items.LessonItems;
+import ru.imaginaerum.lesson26_2.init.stats.ModStats;
 import ru.imaginaerum.lesson26_2.init.tags.ModTags;
 
 import java.util.function.Consumer;
@@ -66,6 +67,7 @@ public class MetalDetectorItem extends Item {
                     spawnFoundParticles(level, positionClicked, blockState);
 
                     addDataToDataTablet(player, positionClicked.below(i));
+                    player.awardStat(ModStats.VALUABLES_FOUND.get(), 1);
 
                     break;
                 }
@@ -78,6 +80,7 @@ public class MetalDetectorItem extends Item {
 
         return InteractionResult.SUCCESS;
     }
+
     private void addDataToDataTablet(Player player, BlockPos position) {
         int slotIndex = player.getInventory().findSlotMatchingItem(new ItemStack(LessonItems.DATA_TABLET.get()));
         if (slotIndex == -1) {
