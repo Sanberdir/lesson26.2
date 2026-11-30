@@ -1,0 +1,10 @@
+{
+  "values": {
+    "lesson26_2:onion": {
+      "chance": 0.5
+    },
+    "lesson26_2:onion_seeds": {
+      "chance": 0.3
+    }
+  }
+}

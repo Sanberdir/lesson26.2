@@ -3,13 +3,14 @@
   "item.lesson26_2.raw_azurite": "Raw Azurite",
   "item.lesson26_2.metal_detector": "Metal Detector",
   "item.lesson26_2.onion": "Onion",
+  "item.lesson26_2.onion_seeds": "Onion Crop",
   "item.lesson26_2.end_fire_starter": "End Fire Starter",
   "itemGroup.lesson26_2.lesson_tab_items": "Lesson Tab Items",
   "itemGroup.lesson26_2.lesson_tab_blocks": "Lesson Tab Blocks",
 
   "message.lesson26_2.valuables_found": "Valuables Found: %s at (%s, %s, %s)",
 
-
+  "block.lesson26_2.onion_crop": "Onion Crop",
   "block.lesson26_2.azurite_block": "Block of Azurite",
   "block.lesson26_2.raw_azurite_block": "Block of Raw Azurite",
   "block.lesson26_2.azurite_ore": "Azurite Ore",

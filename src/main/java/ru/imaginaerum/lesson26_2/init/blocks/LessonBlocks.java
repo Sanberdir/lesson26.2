@@ -14,6 +14,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import ru.imaginaerum.lesson26_2.Lesson26_2;
 import ru.imaginaerum.lesson26_2.init.blocks.custom.AzuriteLampBlock;
 import ru.imaginaerum.lesson26_2.init.blocks.custom.MagicBlock;
+import ru.imaginaerum.lesson26_2.init.blocks.custom.OnionCropBlock;
 import ru.imaginaerum.lesson26_2.init.blocks.custom.PedestalBlock;
 import ru.imaginaerum.lesson26_2.init.items.LessonItems;
 
@@ -89,6 +90,10 @@ public class LessonBlocks {
 
     public static final DeferredBlock<Block> PEDESTAL_BLOCK = registerBlock("pedestal",
             properties -> new PedestalBlock(properties.strength(2F).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> ONION_CROP = LESSON_BLOCKS.registerBlock("onion_crop",
+            properties -> new OnionCropBlock(properties.randomTicks().sound(SoundType.CROP)
+                    .instabreak().noCollision().pushReaction(PushReaction.DESTROY)));
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Function<BlockBehaviour.Properties, T> function) {
         DeferredBlock<T> toReturn = LESSON_BLOCKS.registerBlock(name, function);

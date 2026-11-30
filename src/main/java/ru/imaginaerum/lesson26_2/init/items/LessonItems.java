@@ -5,6 +5,7 @@ import net.minecraft.world.item.equipment.ArmorType;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import ru.imaginaerum.lesson26_2.Lesson26_2;
+import ru.imaginaerum.lesson26_2.init.blocks.LessonBlocks;
 import ru.imaginaerum.lesson26_2.init.items.custom.DataTabletItem;
 import ru.imaginaerum.lesson26_2.init.items.custom.MetalDetectorItem;
 import ru.imaginaerum.lesson26_2.init.items.food.LessonFood;
@@ -57,4 +58,6 @@ public class LessonItems {
 
     public static final DeferredItem<Item> BLIZZARD_STAFF = LESSON_ITEMS.registerItem("blizzard_staff",
             properties -> new Item(properties.stacksTo(1)));
+    public static final DeferredItem<Item> ONION_SEEDS = LESSON_ITEMS.registerItem("onion_seeds",
+            properties -> new BlockItem(LessonBlocks.ONION_CROP.get(), properties));
 }

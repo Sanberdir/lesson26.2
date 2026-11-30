@@ -17,6 +17,7 @@ import ru.imaginaerum.lesson26_2.Lesson26_2;
 import ru.imaginaerum.lesson26_2.data.ModDataComponents;
 import ru.imaginaerum.lesson26_2.init.blocks.LessonBlocks;
 import ru.imaginaerum.lesson26_2.init.blocks.custom.AzuriteLampBlock;
+import ru.imaginaerum.lesson26_2.init.blocks.custom.OnionCropBlock;
 import ru.imaginaerum.lesson26_2.init.items.LessonItems;
 import ru.imaginaerum.lesson26_2.init.items.ModArmorMaterials;
 
@@ -86,5 +87,6 @@ public class ModModelProvider extends ModelProvider {
                 .trapdoor(LessonBlocks.AZURITE_TRAPDOOR.get());
 
         blockModels.createNonTemplateModelBlock(LessonBlocks.PEDESTAL_BLOCK.get());
+        blockModels.createCropBlock(LessonBlocks.ONION_CROP.get(), OnionCropBlock.AGE, 0, 1, 2, 3);
     }
 }

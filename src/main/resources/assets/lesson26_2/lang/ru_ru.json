@@ -6,12 +6,12 @@
   "itemGroup.lesson26_2.lesson_tab_items": "Учебная вкладка предметы",
   "itemGroup.lesson26_2.lesson_tab_blocks": "Учебная вкладка блоки",
   "item.lesson26_2.metal_detector": "Металлоискатель",
-
+  "item.lesson26_2.onion_seeds": "Семена лука",
 
 
   "message.lesson26_2.valuables_found": "Найдены ценности: %s в (%s, %s, %s)",
 
-
+  "block.lesson26_2.onion_crop": "Семена лука",
   "block.lesson26_2.azurite_block": "Азуритовый блок",
   "block.lesson26_2.raw_azurite_block": "Блок необработанного азурита",
   "block.lesson26_2.azurite_ore": "Азуритовая руда",
