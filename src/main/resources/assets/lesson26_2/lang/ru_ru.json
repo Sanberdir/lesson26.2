@@ -7,7 +7,11 @@
   "itemGroup.lesson26_2.lesson_tab_blocks": "Учебная вкладка блоки",
   "item.lesson26_2.metal_detector": "Металлоискатель",
   "item.lesson26_2.onion_seeds": "Семена лука",
+  "item.lesson26_2.goji_berries": "Ягоды годжи",
+  "block.lesson26_2.goji_berry_bush": "Куст ягод годжи",
 
+  "item.lesson26_2.rice_shoot": "Рис",
+  "block.lesson26_2.rice_crop": "Семена риса",
 
   "message.lesson26_2.valuables_found": "Найдены ценности: %s в (%s, %s, %s)",
 

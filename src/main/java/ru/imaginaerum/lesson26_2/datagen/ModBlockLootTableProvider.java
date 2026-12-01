@@ -10,6 +10,8 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.SweetBerryBushBlock;
+import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.functions.ApplyBonusCount;
@@ -18,6 +20,7 @@ import net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePrope
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import ru.imaginaerum.lesson26_2.init.blocks.LessonBlocks;
 import ru.imaginaerum.lesson26_2.init.blocks.custom.OnionCropBlock;
+import ru.imaginaerum.lesson26_2.init.blocks.custom.RiceCropBlock;
 import ru.imaginaerum.lesson26_2.init.items.LessonItems;
 
 import java.util.Set;
@@ -29,6 +32,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
 
     @Override
     protected void generate() {
+        var enchantments = this.registries.lookupOrThrow(Registries.ENCHANTMENT);
         dropSelf(LessonBlocks.AZURITE_BLOCK.get());
         dropSelf(LessonBlocks.RAW_AZURITE_BLOCK.get());
 
@@ -62,6 +66,24 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         add(LessonBlocks.ONION_CROP.get(), createCropDrops(LessonBlocks.ONION_CROP.get(),
                 LessonItems.ONION.get(), LessonItems.ONION_SEEDS.get(), LootItemBlockStatePropertyCondition.hasBlockStateProperties(LessonBlocks.ONION_CROP.get())
                         .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(OnionCropBlock.AGE, 3))));
+
+        this.add(LessonBlocks.GOJI_BERRY_BUSH.get(), block -> this.applyExplosionDecay(block, LootTable.lootTable().withPool(
+                LootPool.lootPool().when(
+                                LootItemBlockStatePropertyCondition.hasBlockStateProperties(LessonBlocks.GOJI_BERRY_BUSH.get())
+                                        .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(SweetBerryBushBlock.AGE, 3)))
+                        .add(LootItem.lootTableItem(LessonItems.GOJI_BERRIES))
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(2.0F, 3.0F)))
+                        .apply(ApplyBonusCount.addUniformBonusCount(enchantments.getOrThrow(Enchantments.FORTUNE)))
+        ).withPool(LootPool.lootPool().when(
+                                LootItemBlockStatePropertyCondition.hasBlockStateProperties(LessonBlocks.GOJI_BERRY_BUSH.get())
+                                        .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(SweetBerryBushBlock.AGE, 2))
+                        ).add(LootItem.lootTableItem(LessonItems.GOJI_BERRIES))
+                        .apply(SetItemCountFunction.setCount(UniformGenerator.between(1.0F, 2.0F)))
+                        .apply(ApplyBonusCount.addUniformBonusCount(enchantments.getOrThrow(Enchantments.FORTUNE)))
+        )));
+        add(LessonBlocks.RICE_CROP.get(), createCropDrops(LessonBlocks.RICE_CROP.get(),
+                LessonItems.RICE_SHOOT.get(), LessonItems.RICE_SHOOT.get(), LootItemBlockStatePropertyCondition.hasBlockStateProperties(LessonBlocks.RICE_CROP.get())
+                        .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(RiceCropBlock.AGE, 7))));
     }
 
     protected LootTable.Builder createMultipleOreDrops(Block block, Item item, float minDrops, float maxDrops) {

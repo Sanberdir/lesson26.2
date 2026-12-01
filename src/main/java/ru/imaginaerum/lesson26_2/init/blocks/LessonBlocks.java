@@ -12,10 +12,7 @@ import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import ru.imaginaerum.lesson26_2.Lesson26_2;
-import ru.imaginaerum.lesson26_2.init.blocks.custom.AzuriteLampBlock;
-import ru.imaginaerum.lesson26_2.init.blocks.custom.MagicBlock;
-import ru.imaginaerum.lesson26_2.init.blocks.custom.OnionCropBlock;
-import ru.imaginaerum.lesson26_2.init.blocks.custom.PedestalBlock;
+import ru.imaginaerum.lesson26_2.init.blocks.custom.*;
 import ru.imaginaerum.lesson26_2.init.items.LessonItems;
 
 import java.util.function.Function;
@@ -93,6 +90,13 @@ public class LessonBlocks {
 
     public static final DeferredBlock<Block> ONION_CROP = LESSON_BLOCKS.registerBlock("onion_crop",
             properties -> new OnionCropBlock(properties.randomTicks().sound(SoundType.CROP)
+                    .instabreak().noCollision().pushReaction(PushReaction.DESTROY)));
+
+    public static final DeferredBlock<Block> GOJI_BERRY_BUSH = LESSON_BLOCKS.registerBlock("goji_berry_bush",
+            properties -> new GojiBerryBushBlock(properties.randomTicks().sound(SoundType.SWEET_BERRY_BUSH)
+                    .noCollision().pushReaction(PushReaction.DESTROY)));
+    public static final DeferredBlock<Block> RICE_CROP = LESSON_BLOCKS.registerBlock("rice_crop",
+            properties -> new RiceCropBlock(properties.randomTicks().sound(SoundType.CROP)
                     .instabreak().noCollision().pushReaction(PushReaction.DESTROY)));
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Function<BlockBehaviour.Properties, T> function) {

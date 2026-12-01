@@ -17,7 +17,9 @@ import ru.imaginaerum.lesson26_2.Lesson26_2;
 import ru.imaginaerum.lesson26_2.data.ModDataComponents;
 import ru.imaginaerum.lesson26_2.init.blocks.LessonBlocks;
 import ru.imaginaerum.lesson26_2.init.blocks.custom.AzuriteLampBlock;
+import ru.imaginaerum.lesson26_2.init.blocks.custom.GojiBerryBushBlock;
 import ru.imaginaerum.lesson26_2.init.blocks.custom.OnionCropBlock;
+import ru.imaginaerum.lesson26_2.init.blocks.custom.RiceCropBlock;
 import ru.imaginaerum.lesson26_2.init.items.LessonItems;
 import ru.imaginaerum.lesson26_2.init.items.ModArmorMaterials;
 
@@ -88,5 +90,7 @@ public class ModModelProvider extends ModelProvider {
 
         blockModels.createNonTemplateModelBlock(LessonBlocks.PEDESTAL_BLOCK.get());
         blockModels.createCropBlock(LessonBlocks.ONION_CROP.get(), OnionCropBlock.AGE, 0, 1, 2, 3);
+        blockModels.createCropBlock(LessonBlocks.GOJI_BERRY_BUSH.get(), GojiBerryBushBlock.AGE, 0, 1, 2, 3);
+        blockModels.createCropBlock(LessonBlocks.RICE_CROP.get(), RiceCropBlock.AGE, 0, 1, 2, 3, 4, 5, 6, 7);
     }
 }

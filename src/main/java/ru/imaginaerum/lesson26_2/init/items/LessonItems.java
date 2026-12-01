@@ -60,4 +60,10 @@ public class LessonItems {
             properties -> new Item(properties.stacksTo(1)));
     public static final DeferredItem<Item> ONION_SEEDS = LESSON_ITEMS.registerItem("onion_seeds",
             properties -> new BlockItem(LessonBlocks.ONION_CROP.get(), properties));
+
+    public static final DeferredItem<Item> GOJI_BERRIES = LESSON_ITEMS.registerItem("goji_berries",
+            properties -> new BlockItem(LessonBlocks.GOJI_BERRY_BUSH.get(), properties.food(LessonFood.GOJI_BERRIES)));
+
+    public static final DeferredItem<Item> RICE_SHOOT = LESSON_ITEMS.registerItem("rice_shoot",
+            properties -> new PlaceOnWaterBlockItem(LessonBlocks.RICE_CROP.get(), properties));
 }
