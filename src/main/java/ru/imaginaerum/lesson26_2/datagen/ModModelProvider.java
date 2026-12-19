@@ -76,7 +76,7 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateBow(LessonItems.KAUPEN_BOW.get());
 
         itemModels.declareCustomModelItem(LessonItems.BLIZZARD_STAFF.get());
-
+        itemModels.generateFlatItem(LessonItems.BAR_BRAWL_MUSIC_DISC.get(), ModelTemplates.FLAT_ITEM);
         blockModels.family(LessonBlocks.AZURITE_BLOCK.get())
                 .stairs(LessonBlocks.AZURITE_STAIRS.get())
                 .slab(LessonBlocks.AZURITE_SLAB.get())
@@ -92,5 +92,6 @@ public class ModModelProvider extends ModelProvider {
         blockModels.createCropBlock(LessonBlocks.ONION_CROP.get(), OnionCropBlock.AGE, 0, 1, 2, 3);
         blockModels.createCropBlock(LessonBlocks.GOJI_BERRY_BUSH.get(), GojiBerryBushBlock.AGE, 0, 1, 2, 3);
         blockModels.createCropBlock(LessonBlocks.RICE_CROP.get(), RiceCropBlock.AGE, 0, 1, 2, 3, 4, 5, 6, 7);
+
     }
 }

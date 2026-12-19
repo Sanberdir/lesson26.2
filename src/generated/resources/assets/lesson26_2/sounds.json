@@ -1,0 +1,23 @@
+{
+  "bar_brawl": {
+    "sounds": [
+      {
+        "name": "lesson26_2:bar_brawl",
+        "stream": true
+      }
+    ],
+    "subtitle": "sounds.lesson26_2.bar_brawl"
+  },
+  "valuables_found": {
+    "sounds": [
+      "lesson26_2:valuables_found"
+    ],
+    "subtitle": "sounds.lesson26_2.valuables_found"
+  },
+  "valuables_not_found": {
+    "sounds": [
+      "lesson26_2:valuables_not_found"
+    ],
+    "subtitle": "sounds.lesson26_2.valuables_not_found"
+  }
+}

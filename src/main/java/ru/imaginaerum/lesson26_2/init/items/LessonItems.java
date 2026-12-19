@@ -5,6 +5,7 @@ import net.minecraft.world.item.equipment.ArmorType;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import ru.imaginaerum.lesson26_2.Lesson26_2;
+import ru.imaginaerum.lesson26_2.init.sounds.LessonSounds;
 import ru.imaginaerum.lesson26_2.init.blocks.LessonBlocks;
 import ru.imaginaerum.lesson26_2.init.items.custom.DataTabletItem;
 import ru.imaginaerum.lesson26_2.init.items.custom.MetalDetectorItem;
@@ -66,4 +67,7 @@ public class LessonItems {
 
     public static final DeferredItem<Item> RICE_SHOOT = LESSON_ITEMS.registerItem("rice_shoot",
             properties -> new PlaceOnWaterBlockItem(LessonBlocks.RICE_CROP.get(), properties));
+
+    public static final DeferredItem<Item> BAR_BRAWL_MUSIC_DISC = LESSON_ITEMS.registerItem("bar_brawl_music_disc",
+            properties -> new Item(properties.jukeboxPlayable(LessonSounds.BAR_BRAWL_KEY).rarity(Rarity.EPIC).stacksTo(1)));
 }

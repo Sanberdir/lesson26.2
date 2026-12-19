@@ -53,6 +53,7 @@ public class LessonTabs {
                         output.accept(LessonItems.ONION_SEEDS.get());
                         output.accept(LessonItems.GOJI_BERRIES.get());
                         output.accept(LessonItems.RICE_SHOOT.get());
+                        output.accept(LessonItems.BAR_BRAWL_MUSIC_DISC.get());
                         // Добавляйте другие предметы здесь
                     })
                     .build());

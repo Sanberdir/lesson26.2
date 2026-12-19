@@ -21,6 +21,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import ru.imaginaerum.lesson26_2.data.ModDataComponents;
 import ru.imaginaerum.lesson26_2.init.items.LessonItems;
+import ru.imaginaerum.lesson26_2.init.sounds.LessonSounds;
 import ru.imaginaerum.lesson26_2.init.stats.ModStats;
 import ru.imaginaerum.lesson26_2.init.tags.ModTags;
 
@@ -61,8 +62,8 @@ public class MetalDetectorItem extends Item {
                     // damage the item
                     context.getItemInHand().hurtAndBreak(1, player, context.getHand());
                     // play sound
-                    level.playSound(null, positionClicked, SoundEvents.AMETHYST_BLOCK_CHIME,
-                            SoundSource.BLOCKS, 1.5f, 1f);
+                    level.playSound(null, positionClicked, LessonSounds.VALUABLES_FOUND.get(),
+                            SoundSource.BLOCKS, 1.5f, 0.8F + level.getRandom().nextFloat() * 0.4F);
                     // spawn particles
                     spawnFoundParticles(level, positionClicked, blockState);
 
@@ -73,8 +74,10 @@ public class MetalDetectorItem extends Item {
                 }
             }
 
-            if(!foundBlock) {
+            if (!foundBlock) {
                 outputNoValuablesFound(player);
+                level.playSound(null, positionClicked, LessonSounds.VALUABLES_NOT_FOUND.get(),
+                        SoundSource.BLOCKS, 1.5f, 0.8F + level.getRandom().nextFloat() * 0.4F);
             }
         }
 

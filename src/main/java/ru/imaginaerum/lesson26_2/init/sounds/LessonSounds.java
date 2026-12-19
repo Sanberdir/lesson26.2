@@ -1,0 +1,32 @@
+package ru.imaginaerum.lesson26_2.init.sounds;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.world.item.JukeboxSong;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredRegister;
+import ru.imaginaerum.lesson26_2.Lesson26_2;
+
+import java.util.function.Supplier;
+public class LessonSounds {
+    public static final DeferredRegister<SoundEvent> SOUND_EVENTS =
+            DeferredRegister.create(BuiltInRegistries.SOUND_EVENT, Lesson26_2.MODID);
+
+    public static final Supplier<SoundEvent> VALUABLES_FOUND = SOUND_EVENTS.register("valuables_found",
+            () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(Lesson26_2.MODID, "valuables_found")));
+    public static final Supplier<SoundEvent> VALUABLES_NOT_FOUND = SOUND_EVENTS.register("valuables_not_found",
+            () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(Lesson26_2.MODID, "valuables_not_found")));
+
+    public static final DeferredHolder<SoundEvent, SoundEvent> BAR_BRAWL = registerJukeboxSong("bar_brawl");
+    public static final ResourceKey<JukeboxSong> BAR_BRAWL_KEY = createSong("bar_brawl");
+
+    private static ResourceKey<JukeboxSong> createSong(String name) {
+        return ResourceKey.create(Registries.JUKEBOX_SONG, Identifier.fromNamespaceAndPath(Lesson26_2.MODID, name));
+    }
+
+    private static DeferredHolder<SoundEvent, SoundEvent> registerJukeboxSong(String name) {
+        return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(Lesson26_2.MODID, name)));
+    }
+}
