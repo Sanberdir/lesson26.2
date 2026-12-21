@@ -77,5 +77,8 @@
   "painting.lesson26_2.saw_them.title": "Saw Them",
   "painting.lesson26_2.saw_them.author": "NanoAttack",
   "painting.lesson26_2.world.title": "World",
-  "painting.lesson26_2.world.author": "NanoAttack"
+  "painting.lesson26_2.world.author": "NanoAttack",
+
+  "effect.lesson26_2.stinky": "Stinky",
+  "effect.lesson26_2.stinky.description": "Causes entities around you to take damage"
 }
