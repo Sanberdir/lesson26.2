@@ -80,5 +80,8 @@
   "painting.lesson26_2.world.author": "NanoAttack",
 
   "effect.lesson26_2.stinky": "Stinky",
-  "effect.lesson26_2.stinky.description": "Causes entities around you to take damage"
+  "effect.lesson26_2.stinky.description": "Causes entities around you to take damage",
+  "item.minecraft.potion.effect.stinky_potion": "Stinky Potion",
+  "item.minecraft.splash_potion.effect.stinky_potion": "Stinky Splash Potion",
+  "item.minecraft.lingering_potion.effect.stinky_potion": "Stinky Lingering Potion"
 }

@@ -80,5 +80,9 @@
   "painting.lesson26_2.world.author": "NanoAttack",
 
   "effect.lesson26_2.stinky": "Вонь",
-  "effect.lesson26_2.stinky.description": "Сущности рядом с тобой получают небольшой урон от вони"
+  "effect.lesson26_2.stinky.description": "Сущности рядом с тобой получают небольшой урон от вони",
+
+  "item.minecraft.potion.effect.stinky_potion": "Вонючее зелье",
+  "item.minecraft.splash_potion.effect.stinky_potion": "Взрывное вонючее зелье",
+  "item.minecraft.lingering_potion.effect.stinky_potion": "Туманное вонючее зелье"
 }

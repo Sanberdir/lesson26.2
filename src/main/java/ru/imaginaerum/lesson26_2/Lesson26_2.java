@@ -13,6 +13,7 @@ import ru.imaginaerum.lesson26_2.init.blocks.LessonBlocks;
 import ru.imaginaerum.lesson26_2.init.creative_tabs.LessonTabs;
 import ru.imaginaerum.lesson26_2.init.effects.ModEffects;
 import ru.imaginaerum.lesson26_2.init.items.LessonItems;
+import ru.imaginaerum.lesson26_2.init.potions.ModPotions;
 import ru.imaginaerum.lesson26_2.init.sounds.LessonSounds;
 import ru.imaginaerum.lesson26_2.init.stats.ModStats;
 
@@ -28,6 +29,7 @@ public class Lesson26_2 {
         ModStats.CUSTOM_STATS.register(modEventBus);
         LessonSounds.SOUND_EVENTS.register(modEventBus);
         ModEffects.MOB_EFFECTS.register(modEventBus);
+        ModPotions.POTIONS.register(modEventBus);
         NeoForge.EVENT_BUS.register(this);
         ModDataComponents.DATA_COMPONENT_TYPES.register(modEventBus);
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
