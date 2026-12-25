@@ -79,6 +79,9 @@
   "painting.lesson26_2.world.title": "World",
   "painting.lesson26_2.world.author": "NanoAttack",
 
+  "death.attack.stinky": "%s was stinkied to death!",
+  "death.attack.stinky.player": "%s was stinkied to death trying to outrun %s",
+
   "effect.lesson26_2.stinky": "Stinky",
   "effect.lesson26_2.stinky.description": "Causes entities around you to take damage",
   "item.minecraft.potion.effect.stinky_potion": "Stinky Potion",

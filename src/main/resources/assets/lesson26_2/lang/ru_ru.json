@@ -79,6 +79,9 @@
   "painting.lesson26_2.world.title": "Мир",
   "painting.lesson26_2.world.author": "NanoAttack",
 
+  "death.attack.stinky": "%s провонялся до смерти!",
+  "death.attack.stinky.player": "%s умер от вони, пока убегал от %s",
+
   "effect.lesson26_2.stinky": "Вонь",
   "effect.lesson26_2.stinky.description": "Сущности рядом с тобой получают небольшой урон от вони",
 
