@@ -1,4 +1,11 @@
 {
+  "advancements.lesson26_2.root.title": "TutorialMod Advancements",
+  "advancements.lesson26_2.plant_custom.title": "TutorialMod Advancements Pretty Cool!",
+  "advancements.lesson26_2.metal_detector.title": "Plant a Custom Plant",
+  "advancements.lesson26_2.root.description": "Planting these custom plants is pretty neat!",
+  "advancements.lesson26_2.plant_custom.description": "Detected Valuables",
+  "advancements.lesson26_2.metal_detector.description": "Try finding valuables with the Metal Detector",
+
   "_comment": "=== ITEM GROUPS ===",
   "itemGroup.lesson26_2.lesson_tab_items": "Lesson Tab Items",
   "itemGroup.lesson26_2.lesson_tab_blocks": "Lesson Tab Blocks",

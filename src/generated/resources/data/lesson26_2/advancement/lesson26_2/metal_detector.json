@@ -1,0 +1,41 @@
+{
+  "parent": "minecraft:lesson26_2/plant_custom",
+  "criteria": {
+    "metal_detector": {
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "can_see_sky": true
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "lesson26_2:metal_detector"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:item_used_on_block"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.lesson26_2.metal_detector.description"
+    },
+    "icon": {
+      "id": "lesson26_2:metal_detector"
+    },
+    "title": {
+      "translate": "advancements.lesson26_2.metal_detector.title"
+    }
+  },
+  "requirements": [
+    [
+      "metal_detector"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

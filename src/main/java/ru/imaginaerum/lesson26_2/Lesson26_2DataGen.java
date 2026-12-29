@@ -33,6 +33,6 @@ public class Lesson26_2DataGen {
         generator.addProvider(true, new ModPaintingTagsProvider(packOutput, lookupProvider));
         generator.addProvider(true, new ModDatapackProvider(packOutput, lookupProvider));
         generator.addProvider(true, new LessonSoundsProvider(packOutput));
-
+        generator.addProvider(true, new ModAdvancements(packOutput, lookupProvider));
     }
 }

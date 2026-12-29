@@ -1,4 +1,11 @@
 {
+  "advancements.lesson26_2.root.title": "Достижения TutorialMod",
+  "advancements.lesson26_2.plant_custom.title": "Достижения TutorialMod — Просто класс!",
+  "advancements.lesson26_2.metal_detector.title": "Посадите особое растение",
+  "advancements.lesson26_2.root.description": "Выращивать эти особые растения — довольно занятно!",
+  "advancements.lesson26_2.plant_custom.description": "Обнаружены ценности",
+  "advancements.lesson26_2.metal_detector.description": "Попробуйте найти ценности с помощью металлоискателя",
+
   "_comment": "=== ВКЛАДКИ ТВОРЧЕСКОГО РЕЖИМА ===",
   "itemGroup.lesson26_2.lesson_tab_items": "Учебная вкладка: предметы",
   "itemGroup.lesson26_2.lesson_tab_blocks": "Учебная вкладка: блоки",
