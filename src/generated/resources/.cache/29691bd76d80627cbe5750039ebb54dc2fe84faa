@@ -1,4 +1,4 @@
-// 26.2	2026-12-03T09:50:44.3834374	Model Definitions - lesson26_2
+// 26.2	2026-12-29T17:48:30.129904	Model Definitions - lesson26_2
 3e5d88f8eb395c56fd2e5b0eeb2c0b5a37c251b8 assets/lesson26_2/blockstates/azurite_block.json
 e316f240a7c9e30b6f3dfc898cd6e17a578f38ae assets/lesson26_2/blockstates/azurite_button.json
 b0519bd9a1e2433b53dea6889015b99c6569e0a0 assets/lesson26_2/blockstates/azurite_deepslate_ore.json
@@ -58,6 +58,7 @@ e0f05624562803444aed239f419b7c6401cf83f8 assets/lesson26_2/items/metal_detector.
 1dc4adb6415b7874e0d60078801d3a6b041b43b4 assets/lesson26_2/items/onion.json
 b89959e6d4ead79060fe453a72712e4097eccd40 assets/lesson26_2/items/onion_seeds.json
 c0b275d6dde906de47bcb7f582c963b1ab24cdad assets/lesson26_2/items/pedestal.json
+6c3399474eee13997e78e115d7955a647b6c095c assets/lesson26_2/items/radiation_staff.json
 c3c00d3bec5de670b510f371a8f78ce970a21e96 assets/lesson26_2/items/raw_azurite.json
 56dcc73e8d3b47b35683dcc314d67a94d5ead8f1 assets/lesson26_2/items/raw_azurite_block.json
 b28bac141ad6000d14caee16d75ad4a4a99cfeda assets/lesson26_2/items/rice_shoot.json
@@ -188,5 +189,6 @@ fd3a8c2c6c16eef0cc93812fe0f3c8dd052163ea assets/lesson26_2/models/item/kaupen_bo
 b333ec1b31d7d84fd3990f43264740803fe9021a assets/lesson26_2/models/item/metal_detector.json
 c7df4453b787a7ff8831476856a9ea4434bd6521 assets/lesson26_2/models/item/onion.json
 16789fcc34a77316f556b0b0dd2418e1ff36073c assets/lesson26_2/models/item/onion_seeds.json
+16f5b298d9a6a15425d3e78ab8eb387b94151e53 assets/lesson26_2/models/item/radiation_staff.json
 336738b78ea2652cd4ee6c4b2a895a8bfe192de2 assets/lesson26_2/models/item/raw_azurite.json
 6882d28880d0bec5bdcde172fe272ea2dc48f4f7 assets/lesson26_2/models/item/rice_shoot.json

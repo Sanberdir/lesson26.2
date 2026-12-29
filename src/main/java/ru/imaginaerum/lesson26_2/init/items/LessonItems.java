@@ -70,4 +70,7 @@ public class LessonItems {
 
     public static final DeferredItem<Item> BAR_BRAWL_MUSIC_DISC = LESSON_ITEMS.registerItem("bar_brawl_music_disc",
             properties -> new Item(properties.jukeboxPlayable(LessonSounds.BAR_BRAWL_KEY).rarity(Rarity.EPIC).stacksTo(1)));
+
+    public static final DeferredItem<Item> RADIATION_STAFF = LESSON_ITEMS.registerItem("radiation_staff",
+            properties -> new Item(properties.rarity(Rarity.EPIC).stacksTo(1)));
 }
